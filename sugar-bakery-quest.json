@@ -1,0 +1,28 @@
+
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "bundleId": "YOUR_BUNDLE_ID",
+  "adsEnabled": true,
+  "banner": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/2435281174"
+  },
+  "interstitial": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/4411468910",
+    "firstAdFreeLevels": 5,
+    "everyCompletedLevels": 3,
+    "cooldownSeconds": 120
+  },
+  "rewarded": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/1712485313"
+  },
+  "appOpen": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-3940256099942544/5575463023",
+    "cooldownSeconds": 300,
+    "minimumBackgroundSeconds": 60
+  }
+}
