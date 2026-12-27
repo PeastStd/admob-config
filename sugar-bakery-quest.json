@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "revision": 1,
   "bundleId": "com.sugarbakery.match3",
-  "adsEnabled": true,
+  "adsEnabled": false,
   "banner": {
     "enabled": true,
     "adUnitId": "ca-app-pub-3940256099942544/2435281174"
